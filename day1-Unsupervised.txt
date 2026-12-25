@@ -1,0 +1,80 @@
+02. Supervised Learning — Part 2
+Classification
+Classification is a type of supervised learning that predicts a category (class) from a finite set of possible outputs.
+
+Example — Breast Cancer Detection
+- Input (X) → Tumor size, patient's age.
+- Output (Y) →
+  - 0 — Benign (Non-cancerous)
+  - 1 — Malignant (Cancerous)
+Types of Classification
+- Binary Classification — Two possible categories (0 or 1).
+- Multiclass Classification — More than two categories (0, 1, 2, etc.).
+Categories can be numerical (0, 1) or non-numerical (Cat, Dog). Numbers here represent labels.
+Decision Boundary
+A line, curve or surface learned by the algorithm to separate different classes and classify new inputs.
+
+A model can use multiple features (age, tumor size, cell shape, etc.) to make predictions.
+
+================================================================
+Regression vs Classification
+================================================================
+Regression	                               Classification
+Predicts continuous numerical values	     Predicts discrete categories
+Infinite possible values within a range    	Finite possible classes
+House price prediction	                    Cancer detection
+
+
+
+=============================================================
+
+# 03. Unsupervised Learning — Part 1
+
+### Unsupervised Learning
+
+A type of Machine Learning where an algorithm learns from **unlabeled data** to discover hidden patterns, relationships or structures on its own.
+
+- **X (Input)** — Available.
+- **Y (Output Label)** — Not provided.
+
+### Clustering
+
+A type of unsupervised learning that automatically groups similar data points into groups called **clusters**, based on their common characteristics.
+
+### Applications of Clustering
+
+- **Google News** — Groups related news articles.
+- **DNA Analysis** — Groups individuals based on similar gene activity.
+- **Market Segmentation** — Groups customers based on similar interests, needs or behavior.
+
+### Supervised vs Unsupervised Learning
+
+| Supervised Learning | Unsupervised Learning |
+|---|---|
+| Labeled data (X, Y) | Unlabeled data (X) |
+| Learns from correct answers | Discovers hidden patterns |
+| Regression, Classification | Clustering and others |
+
+**Remember:** Classification predicts predefined categories, while clustering discovers groups automatically.
+
+========================================================================================
+
+04. Unsupervised Learning — Part 2
+Types of Unsupervised Learning
+1. Clustering
+
+Groups similar data points together based on common characteristics.
+- Example — Grouping customers based on shopping behavior.
+2. Anomaly Detection
+
+Identifies unusual data points or events that differ from normal patterns.
+- Example — Detecting suspicious bank transactions (fraud detection).
+3. Dimensionality Reduction
+
+Reduces the number of features in a dataset while preserving as much important information as possible.
+- Example — Reducing 100 features to 10 while retaining most of the useful information.
+Quick Revision
+Algorithm	Purpose
+Clustering	Group similar data
+Anomaly Detection	Find unusual data
+Dimensionality Reduction	Reduce features with minimal information loss
