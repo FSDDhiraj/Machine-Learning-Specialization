@@ -1,1 +1,20 @@
 //Supervised Machine learning
+01. Supervised Learning — Part 1
+Supervised Learning is a type of Machine Learning where an algorithm learns from labeled data (inputs with correct answers) to predict outputs for new inputs.
+
+It learns Input-to-Output Mapping (X → Y).
+- X (Feature) — Input data.
+- Y (Label) — Correct output.
+- Training — Learning patterns from X and Y pairs.
+- Prediction — Predicting output for unseen inputs.
+Types of Supervised Learning
+Type	Predicts	Example
+Regression	Continuous numerical values	House price
+Classification	Categories	Spam or Not Spam
+Regression
+Regression predicts a numerical value from infinitely many possible values within a range.
+
+Example: Predicting a house price based on its size.
+- Input (X) → 750 sq. ft.
+- Predicted output (Ŷ) → $150,000
+Fitting means finding a suitable straight line or curve that represents the relationship between input and output to make accurate predictions.
